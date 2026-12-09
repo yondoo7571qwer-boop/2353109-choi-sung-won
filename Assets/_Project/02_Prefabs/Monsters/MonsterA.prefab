@@ -234,7 +234,7 @@ MonoBehaviour:
   - 0.1429
   attackDamageFrame: 8
   attackSfx:
-    clip: {fileID: 8300000, guid: 00edbd345f77b5145a339ed4da43f264, type: 3}
+    clip: {fileID: 8300000, guid: 1aafa35357adc3f4085026f771cbc500, type: 3}
     volume: 1
     pitchVariance: 0.05
   hitSfx:
